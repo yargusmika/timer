@@ -1,0 +1,120 @@
+:root {
+    --numbers_gap: 40px;
+    --numbers_div_gap: 10px;
+    --numbers_div_padding: 10px;
+    --numbers_input_width: 100px;
+
+}
+
+.numbers {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 200px;
+    gap: var(--numbers_gap);
+}
+
+.numbers div {
+    display: flex;
+    padding: var(--numbers_div_padding);
+    gap: var(--numbers_div_gap);
+    align-items: flex-end;
+}
+
+.numbers .timer_h, .numbers .timer_m {
+    width: var(--numbers_input_width);
+    height: 65px;
+
+    font-size: 50px;
+    
+    margin: 0 auto;
+    vertical-align: middle;
+    
+    border: 2px solid #ada6a6;
+}
+
+
+
+/* Общий блок для кнопки и таймера */
+.timer {
+    display: grid;
+    padding-top: 30px;
+}
+
+/* Клавиша старта */
+.timer .button {
+    width: calc(180px * 2 + var(--numbers_gap));
+    height: 65px;
+
+    justify-self: center;
+
+    border: none;
+    border-radius: 20px;
+    background-color: #ada6a6;
+    color: white;
+    font-size: 30px;
+    transition: .5s;
+
+    margin-bottom: 20px;
+}
+
+.timer .button:hover {
+    background-color: #7c7b7b;
+
+    transition: .5s;
+}
+
+/* Кнопка паузы неактивная*/
+.timer .button_disable {
+    background-color: rgb(219, 219, 219);
+}
+.timer .button_disable:hover {
+    background-color: rgb(219, 219, 219);
+}
+
+/* Кнопка паузы */
+.timer .button_red {
+    background-color: #f00;
+}
+
+.timer .button_red:hover {
+    background-color: #f00;
+}
+
+/* Таймер */
+.timer time {
+    margin-top: 35px;
+    font-size: 70px;
+    justify-self: center
+}
+
+
+/* Конопка окончания таймера */
+#stop_music {
+    display: none;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 2px solid #f00;
+
+    margin: 0 auto;
+
+    font-size: 70px;
+    color: #f00;
+    background: white;
+
+
+    position: absolute;
+    top: 150px;
+    left: 0;
+    right: 0;
+}
+
+/* Стиль который будет все глушить по цвету */
+.all_opacity_down {
+    opacity: 0.1;
+}
+
+.active {
+    display: block !important;
+}

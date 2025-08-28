@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+    <div id="body" class="container">
+        <div class="numbers d-flex">
+            <div>
+                <input id="h" class="timer_h" type="number" name="h" id="hours" value="0"><label>часов</label>
+            </div>
+            <div>
+                <input id="m" class="timer_m" type="number" name="m" id="hours" value="0"><label>минут</label>
+            </div>
+            <div>
+                <input id="s" class="timer_m" type="number" name="s" id="hours" value="10"><label>секунд</label>
+            </div>
+        </div>
+        <div class="timer">
+            <button id="start_timer" class="button">Старт</button>
+            <button id="pause_timer" class="button button_disable">Пауза</button>
+            <time id="time_obj" datetime="T00:55:56">00:00:00</time>
+
+        </div>
+    </div>
+    <div class="container d-grid">
+        <button id="stop_music" >X</button>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
